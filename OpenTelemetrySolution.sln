@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenTelemetryApi", "OpenTelemetryApi\OpenTelemetryApi.csproj", "{C8D0726A-97A4-4421-8257-9F06062E00E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkerApi", "WorkerApi\WorkerApi.csproj", "{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C8D0726A-97A4-4421-8257-9F06062E00E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8D0726A-97A4-4421-8257-9F06062E00E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8D0726A-97A4-4421-8257-9F06062E00E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8D0726A-97A4-4421-8257-9F06062E00E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C8D0726A-97A4-4421-8257-9F06062E00E1} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29F79543-AC90-4317-B1C7-6F1A01780E2A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\rabbitmqhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\rabbitmqhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\models\\rabbitmqconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\models\\rabbitmqconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}|WorkerApi\\WorkerApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\workerapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4EDEEF9E-6072-4C0D-B373-6A464EBCAA77}|WorkerApi\\WorkerApi.csproj|solutionrelative:workerapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\opentelemetrysample\\opentelemetryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D0726A-97A4-4421-8257-9F06062E00E1}|OpenTelemetryApi\\OpenTelemetryApi.csproj|solutionrelative:opentelemetryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RabbitMqHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\RabbitMqHelper.cs",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\RabbitMqHelper.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\RabbitMqHelper.cs",
+              "RelativeToolTip": "OpenTelemetryApi\\RabbitMqHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:40:20.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RabbitMqConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Models\\RabbitMqConfiguration.cs",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\Models\\RabbitMqConfiguration.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Models\\RabbitMqConfiguration.cs",
+              "RelativeToolTip": "OpenTelemetryApi\\Models\\RabbitMqConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:27:57.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\WorkerApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WorkerApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\WorkerApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WorkerApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T15:15:37.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\appsettings.json",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\appsettings.json",
+              "RelativeToolTip": "OpenTelemetryApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T14:02:00.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\WeatherForecast.cs",
+              "RelativeToolTip": "OpenTelemetryApi\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:52:07.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "OpenTelemetryApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:52:14.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Program.cs",
+              "RelativeDocumentMoniker": "OpenTelemetryApi\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\OpenTelemetrySample\\OpenTelemetryApi\\Program.cs",
+              "RelativeToolTip": "OpenTelemetryApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:53:36.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
